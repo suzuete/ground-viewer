@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:57:17.372079+09:00",
+ "updated": "2026-11-30T16:17:17.826438+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,18 +27,18 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-11-30T15:57:17.372079+09:00",
+   "at": "2026-11-30T16:17:17.826438+09:00",
    "error": null,
    "day": "2026-11-30",
-   "checks": 49,
+   "checks": 50,
    "fails": 0
   },
   "toda": {
    "ok": true,
-   "at": "2026-11-30T15:57:17.372079+09:00",
+   "at": "2026-11-30T16:17:17.826438+09:00",
    "error": null,
    "day": "2026-11-30",
-   "checks": 21,
+   "checks": 22,
    "fails": 0
   }
  },
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-11-25T15:17:17.620728+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 564,
-   "open": 16,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-11-25T15:37:17.887445+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1569,
-   "open": 476,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-11-25T15:37:17.887445+09:00",
    "src": "toda",
@@ -5502,6 +5484,24 @@
    "open": 0,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2026-11-30T16:17:17.826438+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1583,
+   "open": 388,
+   "new": 1,
+   "error": ""
+  },
+  {
+   "at": "2026-11-30T16:17:17.826438+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 484,
+   "open": 0,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -6781,8 +6781,48 @@
    "date": "2026-12-05",
    "ground": "安行スポーツセンター",
    "court": "野球場",
-   "period": "終日",
+   "period": "9:00〜11:00",
    "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-05",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "11:00〜13:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-05",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "13:00〜15:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-05",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "15:00〜17:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-05",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "17:00〜19:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-05",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "19:00〜21:00",
+   "status": "open",
    "source": "kawaguchi"
   },
   {
