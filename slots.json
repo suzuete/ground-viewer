@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:17:18.990703+09:00",
+ "updated": "2026-12-02T08:37:19.206914+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,10 +27,10 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-02T08:17:18.990703+09:00",
+   "at": "2026-12-02T08:37:19.206914+09:00",
    "error": null,
    "day": "2026-12-02",
-   "checks": 26,
+   "checks": 27,
    "fails": 0
   },
   "toda": {
@@ -103,15 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-11-27T05:57:17.889049+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1562,
-   "open": 442,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-11-27T06:17:18.061953+09:00",
    "src": "kawaguchi",
@@ -5500,6 +5491,15 @@
    "ok": true,
    "slots": 1512,
    "open": 807,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2026-12-02T08:37:19.206914+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1512,
+   "open": 803,
    "new": 0,
    "error": ""
   }
@@ -11870,7 +11870,7 @@
    "ground": "東スポーツセンター",
    "court": "野球場",
    "period": "17:00〜19:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -13886,30 +13886,6 @@
    "ground": "芝スポーツセンター",
    "court": "野球場",
    "period": "19:00〜21:00",
-   "status": "open",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "9:00〜12:00",
-   "status": "open",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "12:00〜15:00",
-   "status": "open",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "15:00〜18:00",
    "status": "full",
    "source": "kawaguchi"
   },
@@ -13917,6 +13893,30 @@
    "date": "2027-01-14",
    "ground": "青木町公園総合運動場",
    "court": "野球場",
+   "period": "9:00〜12:00",
+   "status": "open",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "青木町公園総合運動場",
+   "court": "野球場",
+   "period": "12:00〜15:00",
+   "status": "open",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "青木町公園総合運動場",
+   "court": "野球場",
+   "period": "15:00〜18:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "青木町公園総合運動場",
+   "court": "野球場",
    "period": "18:00〜21:00",
    "status": "full",
    "source": "kawaguchi"
@@ -15534,7 +15534,7 @@
    "ground": "芝スポーツセンター",
    "court": "野球場",
    "period": "19:00〜21:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -17110,7 +17110,7 @@
    "ground": "芝スポーツセンター",
    "court": "野球場",
    "period": "19:00〜21:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
