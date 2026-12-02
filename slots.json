@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:57:18.835671+09:00",
+ "updated": "2026-12-02T11:17:19.653259+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,18 +27,18 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-02T10:57:18.835671+09:00",
+   "at": "2026-12-02T11:17:19.653259+09:00",
    "error": null,
    "day": "2026-12-02",
-   "checks": 34,
+   "checks": 35,
    "fails": 0
   },
   "toda": {
    "ok": true,
-   "at": "2026-12-02T10:57:18.835671+09:00",
+   "at": "2026-12-02T11:17:19.653259+09:00",
    "error": null,
    "day": "2026-12-02",
-   "checks": 6,
+   "checks": 7,
    "fails": 0
   }
  },
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-11-27T09:37:18.329756+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 535,
-   "open": 10,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-11-27T09:57:17.924632+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1562,
-   "open": 436,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-11-27T09:57:17.924632+09:00",
    "src": "toda",
@@ -5502,6 +5484,24 @@
    "open": 55,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2026-12-02T11:17:19.653259+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1507,
+   "open": 794,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2026-12-02T11:17:19.653259+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 398,
+   "open": 55,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -5518,7 +5518,7 @@
    "ground": "安行スポーツセンター",
    "court": "野球場",
    "period": "11:00〜13:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -5614,7 +5614,7 @@
    "ground": "新郷スポーツセンター",
    "court": "競技場（運動場）",
    "period": "11:00〜13:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -5670,7 +5670,7 @@
    "ground": "東スポーツセンター",
    "court": "野球場",
    "period": "11:00〜13:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -5718,7 +5718,7 @@
    "ground": "芝スポーツセンター",
    "court": "野球場",
    "period": "11:00〜13:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
