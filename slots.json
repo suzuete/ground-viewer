@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:37:20.868702+09:00",
+ "updated": "2026-12-02T23:57:18.941909+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,19 +27,19 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-02T23:37:20.868702+09:00",
+   "at": "2026-12-02T23:57:18.941909+09:00",
    "error": null,
    "day": "2026-12-02",
-   "checks": 73,
+   "checks": 74,
    "fails": 0
   },
   "toda": {
-   "ok": true,
+   "ok": false,
    "at": "2026-12-02T23:37:20.868702+09:00",
-   "error": null,
+   "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#searchButton\")\n",
    "day": "2026-12-02",
-   "checks": 45,
-   "fails": 0
+   "checks": 46,
+   "fails": 1
   }
  },
  "slot_templates": {
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-11-27T22:37:17.723022+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 532,
-   "open": 9,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-11-27T22:57:19.214429+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1567,
-   "open": 424,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-11-27T22:57:19.214429+09:00",
    "src": "toda",
@@ -5502,6 +5484,24 @@
    "open": 55,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2026-12-02T23:57:18.941909+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1505,
+   "open": 776,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2026-12-02T23:57:18.941909+09:00",
+   "src": "toda",
+   "ok": false,
+   "slots": 0,
+   "open": 0,
+   "new": 0,
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded."
   }
  ],
  "slots": [
