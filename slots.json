@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:37:18.851969+09:00",
+ "updated": "2026-12-03T08:57:19.062060+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,10 +27,10 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-03T08:37:18.851969+09:00",
+   "at": "2026-12-03T08:57:19.062060+09:00",
    "error": null,
    "day": "2026-12-03",
-   "checks": 26,
+   "checks": 27,
    "fails": 0
   },
   "toda": {
@@ -103,15 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-11-28T05:57:19.031822+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1569,
-   "open": 428,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-11-28T06:17:17.860287+09:00",
    "src": "kawaguchi",
@@ -5500,6 +5491,15 @@
    "ok": true,
    "slots": 1505,
    "open": 773,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2026-12-03T08:57:19.062060+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1505,
+   "open": 774,
    "new": 0,
    "error": ""
   }
@@ -11550,7 +11550,7 @@
    "ground": "東スポーツセンター",
    "court": "野球場",
    "period": "17:00〜19:00",
-   "status": "full",
+   "status": "open",
    "source": "kawaguchi"
   },
   {
@@ -11598,7 +11598,7 @@
    "ground": "芝スポーツセンター",
    "court": "野球場",
    "period": "17:00〜19:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -11606,7 +11606,7 @@
    "ground": "芝スポーツセンター",
    "court": "野球場",
    "period": "19:00〜21:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -11614,7 +11614,7 @@
    "ground": "青木町公園総合運動場",
    "court": "野球場",
    "period": "9:00〜12:00",
-   "status": "full",
+   "status": "open",
    "source": "kawaguchi"
   },
   {
@@ -11622,7 +11622,7 @@
    "ground": "青木町公園総合運動場",
    "court": "野球場",
    "period": "12:00〜15:00",
-   "status": "full",
+   "status": "open",
    "source": "kawaguchi"
   },
   {
