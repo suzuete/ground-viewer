@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:37:18.287848+09:00",
+ "updated": "2026-12-07T08:57:18.582772+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,10 +27,10 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-07T08:37:18.287848+09:00",
+   "at": "2026-12-07T08:57:18.582772+09:00",
    "error": null,
    "day": "2026-12-07",
-   "checks": 27,
+   "checks": 28,
    "fails": 0
   },
   "toda": {
@@ -103,15 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-02T07:17:20.143838+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1512,
-   "open": 807,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-02T07:37:19.235145+09:00",
    "src": "kawaguchi",
@@ -5502,6 +5493,15 @@
    "open": 728,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2026-12-07T08:57:18.582772+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1537,
+   "open": 727,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -5669,47 +5669,7 @@
    "date": "2026-12-07",
    "ground": "芝スポーツセンター",
    "court": "野球場",
-   "period": "9:00〜11:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-07",
-   "ground": "芝スポーツセンター",
-   "court": "野球場",
-   "period": "11:00〜13:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-07",
-   "ground": "芝スポーツセンター",
-   "court": "野球場",
-   "period": "13:00〜15:00",
-   "status": "open",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-07",
-   "ground": "芝スポーツセンター",
-   "court": "野球場",
-   "period": "15:00〜17:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-07",
-   "ground": "芝スポーツセンター",
-   "court": "野球場",
-   "period": "17:00〜19:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-07",
-   "ground": "芝スポーツセンター",
-   "court": "野球場",
-   "period": "19:00〜21:00",
+   "period": "終日",
    "status": "full",
    "source": "kawaguchi"
   },
