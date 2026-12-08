@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:57:18.573112+09:00",
+ "updated": "2026-12-08T11:17:18.772539+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,18 +27,18 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-08T10:57:18.573112+09:00",
+   "at": "2026-12-08T11:17:18.772539+09:00",
    "error": null,
    "day": "2026-12-08",
-   "checks": 32,
+   "checks": 33,
    "fails": 0
   },
   "toda": {
    "ok": true,
-   "at": "2026-12-08T10:57:18.573112+09:00",
+   "at": "2026-12-08T11:17:18.772539+09:00",
    "error": null,
    "day": "2026-12-08",
-   "checks": 6,
+   "checks": 7,
    "fails": 0
   }
  },
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-03T10:17:18.651884+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1505,
-   "open": 770,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-12-03T10:17:18.651884+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 384,
-   "open": 51,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-03T10:37:19.154718+09:00",
    "src": "kawaguchi",
@@ -5502,6 +5484,24 @@
    "open": 44,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2026-12-08T11:17:18.772539+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1531,
+   "open": 699,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2026-12-08T11:17:18.772539+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 314,
+   "open": 44,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -5518,7 +5518,7 @@
    "ground": "安行スポーツセンター",
    "court": "野球場",
    "period": "11:00〜13:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -5574,7 +5574,7 @@
    "ground": "新郷スポーツセンター",
    "court": "競技場（運動場）",
    "period": "11:00〜13:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -5638,7 +5638,7 @@
    "ground": "芝スポーツセンター",
    "court": "野球場",
    "period": "11:00〜13:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
