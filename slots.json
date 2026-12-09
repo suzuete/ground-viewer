@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:37:18.793100+09:00",
+ "updated": "2026-12-09T16:57:18.903816+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,18 +27,18 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-09T16:37:18.793100+09:00",
+   "at": "2026-12-09T16:57:18.903816+09:00",
    "error": null,
    "day": "2026-12-09",
-   "checks": 51,
+   "checks": 52,
    "fails": 0
   },
   "toda": {
    "ok": true,
-   "at": "2026-12-09T16:37:18.793100+09:00",
+   "at": "2026-12-09T16:57:18.903816+09:00",
    "error": null,
    "day": "2026-12-09",
-   "checks": 24,
+   "checks": 25,
    "fails": 0
   }
  },
@@ -101,24 +101,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-04T15:57:18.259535+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 368,
-   "open": 50,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-12-04T16:17:18.348205+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1515,
-   "open": 742,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-04T16:17:18.348205+09:00",
    "src": "toda",
@@ -5500,6 +5482,24 @@
    "open": 42,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2026-12-09T16:57:18.903816+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1518,
+   "open": 670,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2026-12-09T16:57:18.903816+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 298,
+   "open": 42,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -8187,32 +8187,8 @@
    "date": "2026-12-21",
    "ground": "青木町公園総合運動場",
    "court": "野球場",
-   "period": "9:00〜12:00",
+   "period": "終日",
    "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-21",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "12:00〜15:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-21",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "15:00〜18:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-21",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "18:00〜21:00",
-   "status": "open",
    "source": "kawaguchi"
   },
   {
@@ -9027,32 +9003,8 @@
    "date": "2026-12-24",
    "ground": "青木町公園総合運動場",
    "court": "野球場",
-   "period": "9:00〜12:00",
+   "period": "終日",
    "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-24",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "12:00〜15:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-24",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "15:00〜18:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-24",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "18:00〜21:00",
-   "status": "open",
    "source": "kawaguchi"
   },
   {
