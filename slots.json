@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:17:18.879387+09:00",
+ "updated": "2026-12-10T13:37:18.435661+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,18 +27,18 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-10T13:17:18.879387+09:00",
+   "at": "2026-12-10T13:37:18.435661+09:00",
    "error": null,
    "day": "2026-12-10",
-   "checks": 41,
+   "checks": 42,
    "fails": 0
   },
   "toda": {
    "ok": true,
-   "at": "2026-12-10T13:17:18.879387+09:00",
+   "at": "2026-12-10T13:37:18.435661+09:00",
    "error": null,
    "day": "2026-12-10",
-   "checks": 13,
+   "checks": 14,
    "fails": 0
   }
  },
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-05T12:17:17.987374+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 355,
-   "open": 50,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-12-05T12:37:17.939577+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1520,
-   "open": 738,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-05T12:37:17.939577+09:00",
    "src": "toda",
@@ -5502,6 +5484,24 @@
    "open": 38,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2026-12-10T13:37:18.435661+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1518,
+   "open": 652,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2026-12-10T13:37:18.435661+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 285,
+   "open": 38,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -5830,7 +5830,7 @@
    "ground": "東スポーツセンター",
    "court": "野球場",
    "period": "9:00〜11:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -5838,7 +5838,7 @@
    "ground": "東スポーツセンター",
    "court": "野球場",
    "period": "11:00〜13:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -5846,7 +5846,7 @@
    "ground": "東スポーツセンター",
    "court": "野球場",
    "period": "13:00〜15:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -5854,7 +5854,7 @@
    "ground": "東スポーツセンター",
    "court": "野球場",
    "period": "15:00〜17:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
