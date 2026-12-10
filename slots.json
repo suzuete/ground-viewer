@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:57:19.010797+09:00",
+ "updated": "2026-12-10T19:17:19.252899+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,18 +27,18 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-10T18:57:19.010797+09:00",
+   "at": "2026-12-10T19:17:19.252899+09:00",
    "error": null,
    "day": "2026-12-10",
-   "checks": 58,
+   "checks": 59,
    "fails": 0
   },
   "toda": {
    "ok": true,
-   "at": "2026-12-10T18:57:19.010797+09:00",
+   "at": "2026-12-10T19:17:19.252899+09:00",
    "error": null,
    "day": "2026-12-10",
-   "checks": 30,
+   "checks": 31,
    "fails": 0
   }
  },
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-05T17:57:18.477797+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 354,
-   "open": 50,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-12-05T18:18:31.641484+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1537,
-   "open": 742,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-05T18:18:31.641484+09:00",
    "src": "toda",
@@ -5502,6 +5484,24 @@
    "open": 38,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2026-12-10T19:17:19.252899+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1525,
+   "open": 646,
+   "new": 1,
+   "error": ""
+  },
+  {
+   "at": "2026-12-10T19:17:19.252899+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 284,
+   "open": 38,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -5598,7 +5598,7 @@
    "ground": "戸塚スポーツセンター",
    "court": "多目的グラウンド（1面）",
    "period": "19:00〜21:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -6061,7 +6061,47 @@
    "date": "2026-12-12",
    "ground": "新郷スポーツセンター",
    "court": "競技場（運動場）",
-   "period": "終日",
+   "period": "9:00〜11:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-12",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "11:00〜13:00",
+   "status": "open",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-12",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "13:00〜15:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-12",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "15:00〜17:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-12",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "17:00〜19:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2026-12-12",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "19:00〜21:00",
    "status": "full",
    "source": "kawaguchi"
   },
