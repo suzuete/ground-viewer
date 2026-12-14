@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:57:18.311077+09:00",
+ "updated": "2026-12-14T14:17:17.722915+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
@@ -27,18 +27,18 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-14T13:57:18.311077+09:00",
+   "at": "2026-12-14T14:17:17.722915+09:00",
    "error": null,
    "day": "2026-12-14",
-   "checks": 43,
+   "checks": 44,
    "fails": 0
   },
   "toda": {
    "ok": true,
-   "at": "2026-12-14T13:57:18.311077+09:00",
+   "at": "2026-12-14T14:17:17.722915+09:00",
    "error": null,
    "day": "2026-12-14",
-   "checks": 16,
+   "checks": 17,
    "fails": 0
   }
  },
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-09T13:17:19.029166+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 299,
-   "open": 42,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-12-09T13:37:19.288870+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1519,
-   "open": 670,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-09T13:37:19.288870+09:00",
    "src": "toda",
@@ -5502,6 +5484,24 @@
    "open": 33,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2026-12-14T14:17:17.722915+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1549,
+   "open": 600,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2026-12-14T14:17:17.722915+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 228,
+   "open": 33,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -8318,7 +8318,7 @@
    "ground": "東スポーツセンター",
    "court": "舟戸運動場",
    "period": "15:00〜17:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -9045,47 +9045,7 @@
    "date": "2027-01-04",
    "ground": "戸塚スポーツセンター",
    "court": "多目的グラウンド（1面）",
-   "period": "9:00〜11:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2027-01-04",
-   "ground": "戸塚スポーツセンター",
-   "court": "多目的グラウンド（1面）",
-   "period": "11:00〜13:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2027-01-04",
-   "ground": "戸塚スポーツセンター",
-   "court": "多目的グラウンド（1面）",
-   "period": "13:00〜15:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2027-01-04",
-   "ground": "戸塚スポーツセンター",
-   "court": "多目的グラウンド（1面）",
-   "period": "15:00〜17:00",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2027-01-04",
-   "ground": "戸塚スポーツセンター",
-   "court": "多目的グラウンド（1面）",
-   "period": "17:00〜19:00",
-   "status": "open",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2027-01-04",
-   "ground": "戸塚スポーツセンター",
-   "court": "多目的グラウンド（1面）",
-   "period": "19:00〜21:00",
+   "period": "終日",
    "status": "full",
    "source": "kawaguchi"
   },
@@ -9246,7 +9206,7 @@
    "ground": "戸塚スポーツセンター",
    "court": "多目的グラウンド（1面）",
    "period": "17:00〜19:00",
-   "status": "open",
+   "status": "full",
    "source": "kawaguchi"
   },
   {
@@ -18078,14 +18038,6 @@
    "ground": "道満グリーンパーク",
    "court": "野球場A",
    "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2026-12-14",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "14:00〜16:00",
    "status": "closed",
    "source": "toda"
   },
