@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-29T23:57:20.805227+09:00",
+ "updated": "2026-12-30T00:17:21.721444+09:00",
  "holidays": [
   "2027-01-01",
   "2027-01-11",
   "2027-02-11",
   "2027-02-23",
   "2027-03-21",
-  "2027-03-22"
+  "2027-03-22",
+  "2027-04-29"
  ],
  "sources": [
   {
@@ -27,10 +28,10 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2026-12-29T23:57:20.805227+09:00",
+   "at": "2026-12-30T00:17:21.721444+09:00",
    "error": null,
-   "day": "2026-12-29",
-   "checks": 73,
+   "day": "2026-12-30",
+   "checks": 1,
    "fails": 0
   },
   "toda": {
@@ -63,9 +64,7 @@
    "9:00〜11:00",
    "11:00〜13:00",
    "13:00〜15:00",
-   "15:00〜17:00",
-   "17:00〜19:00",
-   "19:00〜21:00"
+   "15:00〜17:00"
   ],
   "東スポーツセンター|野球場": [
    "9:00〜11:00",
@@ -103,15 +102,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-25T00:57:19.718164+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1495,
-   "open": 437,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-25T01:17:26.108926+09:00",
    "src": "kawaguchi",
@@ -5502,74 +5492,19 @@
    "open": 0,
    "new": 0,
    "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded."
+  },
+  {
+   "at": "2026-12-30T00:17:21.721444+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1545,
+   "open": 397,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
   {
-   "date": "2026-12-29",
-   "ground": "安行スポーツセンター",
-   "court": "野球場",
-   "period": "休館",
-   "status": "closed",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-29",
-   "ground": "戸塚スポーツセンター",
-   "court": "多目的グラウンド（1面）",
-   "period": "休館",
-   "status": "closed",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-29",
-   "ground": "新郷スポーツセンター",
-   "court": "競技場（運動場）",
-   "period": "休館",
-   "status": "closed",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-29",
-   "ground": "東スポーツセンター",
-   "court": "舟戸運動場",
-   "period": "休館",
-   "status": "closed",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-29",
-   "ground": "東スポーツセンター",
-   "court": "野球場",
-   "period": "休館",
-   "status": "closed",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-29",
-   "ground": "芝スポーツセンター",
-   "court": "野球場",
-   "period": "終日",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-29",
-   "ground": "青木町公園総合運動場",
-   "court": "野球場",
-   "period": "終日",
-   "status": "full",
-   "source": "kawaguchi"
-  },
-  {
-   "date": "2026-12-29",
-   "ground": "鳩ヶ谷スポーツセンター",
-   "court": "前田西野球場",
-   "period": "休館",
-   "status": "closed",
-   "source": "kawaguchi"
-  },
-  {
    "date": "2026-12-30",
    "ground": "安行スポーツセンター",
    "court": "野球場",
@@ -17835,6 +17770,94 @@
   },
   {
    "date": "2027-02-27",
+   "ground": "鳩ヶ谷スポーツセンター",
+   "court": "前田西野球場",
+   "period": "終日",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "終日",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "戸塚スポーツセンター",
+   "court": "多目的グラウンド（1面）",
+   "period": "終日",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "9:00〜11:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "11:00〜13:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "13:00〜15:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "15:00〜17:00",
+   "status": "outside",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "東スポーツセンター",
+   "court": "舟戸運動場",
+   "period": "終日",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "東スポーツセンター",
+   "court": "野球場",
+   "period": "終日",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "芝スポーツセンター",
+   "court": "野球場",
+   "period": "終日",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
+   "ground": "青木町公園総合運動場",
+   "court": "野球場",
+   "period": "終日",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-02-28",
    "ground": "鳩ヶ谷スポーツセンター",
    "court": "前田西野球場",
    "period": "終日",
