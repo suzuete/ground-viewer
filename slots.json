@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:57:20.795315+09:00",
+ "updated": "2027-01-02T09:17:20.656539+09:00",
  "holidays": [
   "2027-01-11",
   "2027-02-11",
@@ -27,19 +27,19 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2027-01-02T08:57:20.795315+09:00",
+   "at": "2027-01-02T09:17:20.656539+09:00",
    "error": null,
    "day": "2027-01-02",
-   "checks": 28,
+   "checks": 29,
    "fails": 0
   },
   "toda": {
-   "ok": false,
-   "at": "2027-01-01T23:37:20.186259+09:00",
-   "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#searchButton\")\n",
-   "day": "2027-01-01",
-   "checks": 46,
-   "fails": 1
+   "ok": true,
+   "at": "2027-01-02T09:17:20.656539+09:00",
+   "error": null,
+   "day": "2027-01-02",
+   "checks": 1,
+   "fails": 0
   }
  },
  "slot_templates": {
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-28T09:37:19.871162+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1527,
-   "open": 397,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-12-28T09:37:19.871162+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 469,
-   "open": 26,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-28T09:57:20.728694+09:00",
    "src": "kawaguchi",
@@ -5500,6 +5482,24 @@
    "ok": true,
    "slots": 1606,
    "open": 820,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2027-01-02T09:17:20.656539+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1606,
+   "open": 820,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2027-01-02T09:17:20.656539+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 399,
+   "open": 25,
    "new": 0,
    "error": ""
   }
@@ -18354,14 +18354,6 @@
    "source": "kawaguchi"
   },
   {
-   "date": "2027-01-02",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
    "date": "2027-01-03",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
@@ -18402,50 +18394,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-02",
+   "date": "2027-01-08",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-03",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-04",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-05",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-06",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-07",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
+   "period": "8:00〜10:00",
    "status": "closed",
    "source": "toda"
   },
@@ -18453,6 +18405,62 @@
    "date": "2027-01-02",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-03",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-04",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-05",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-06",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-07",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-08",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-02",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
    "period": "12:00〜14:00",
    "status": "closed",
    "source": "toda"
@@ -18491,6 +18499,14 @@
   },
   {
    "date": "2027-01-07",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-08",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
    "period": "12:00〜14:00",
@@ -18549,175 +18565,175 @@
    "date": "2027-01-08",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-09",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-13",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-08",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-09",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-13",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-08",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-09",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-13",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-08",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
    "period": "14:00〜16:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
    "status": "closed",
    "source": "toda"
   },
@@ -18773,175 +18789,175 @@
    "date": "2027-01-15",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-16",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-17",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-18",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-19",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-20",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-21",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-15",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-16",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-17",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-18",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-19",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-20",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-21",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-15",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-16",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-17",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-18",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-19",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-20",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-21",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-15",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
    "period": "14:00〜16:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-16",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-17",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-18",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-19",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-20",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-21",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-22",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-16",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-17",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-18",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-19",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-20",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-21",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-22",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-16",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-17",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-18",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-19",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-20",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-21",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-22",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
    "status": "closed",
    "source": "toda"
   },
@@ -18997,175 +19013,175 @@
    "date": "2027-01-22",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-23",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-24",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-25",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-26",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-27",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-28",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-22",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-23",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-24",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-25",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-26",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-27",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-28",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-22",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-23",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-24",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-25",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-26",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-27",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-28",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-22",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
    "period": "14:00〜16:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-23",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-24",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-25",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-26",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-27",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-28",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-29",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "8:00〜10:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-23",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-24",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-25",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-26",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-27",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-28",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-29",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "10:00〜12:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-23",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-24",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-25",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-26",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-27",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-28",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-29",
+   "ground": "道満グリーンパーク",
+   "court": "野球場A",
+   "period": "12:00〜14:00",
    "status": "closed",
    "source": "toda"
   },
@@ -19221,7 +19237,7 @@
    "date": "2027-01-29",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
-   "period": "8:00〜10:00",
+   "period": "14:00〜16:00",
    "status": "closed",
    "source": "toda"
   },
@@ -19238,14 +19254,6 @@
    "ground": "道満グリーンパーク",
    "court": "野球場A",
    "period": "8:00〜10:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-29",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "10:00〜12:00",
    "status": "closed",
    "source": "toda"
   },
@@ -19266,14 +19274,6 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-29",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "12:00〜14:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
    "date": "2027-01-30",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
@@ -19290,14 +19290,6 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-29",
-   "ground": "道満グリーンパーク",
-   "court": "野球場A",
-   "period": "14:00〜16:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
    "date": "2027-01-30",
    "ground": "道満グリーンパーク",
    "court": "野球場A",
@@ -19310,14 +19302,6 @@
    "ground": "道満グリーンパーク",
    "court": "野球場A",
    "period": "14:00〜16:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-03",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
    "status": "closed",
    "source": "toda"
   },
@@ -19354,11 +19338,11 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-03",
+   "date": "2027-01-08",
    "ground": "北部公園野球場",
    "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "closed",
+   "period": "8:30〜10:30",
+   "status": "open",
    "source": "toda"
   },
   {
@@ -19394,11 +19378,11 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-03",
+   "date": "2027-01-08",
    "ground": "北部公園野球場",
    "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "closed",
+   "period": "10:30〜12:30",
+   "status": "open",
    "source": "toda"
   },
   {
@@ -19434,11 +19418,11 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-03",
+   "date": "2027-01-08",
    "ground": "北部公園野球場",
    "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "closed",
+   "period": "12:30〜14:30",
+   "status": "full",
    "source": "toda"
   },
   {
@@ -19477,8 +19461,8 @@
    "date": "2027-01-08",
    "ground": "北部公園野球場",
    "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "open",
+   "period": "14:30〜16:30",
+   "status": "full",
    "source": "toda"
   },
   {
@@ -19527,845 +19511,813 @@
    "court": "内野(12~1月)",
    "period": "8:30〜10:30",
    "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-16",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-17",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-18",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-19",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-20",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-21",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-22",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-16",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-17",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-18",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-19",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-20",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-21",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-22",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-16",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-17",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-18",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-19",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-20",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-21",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-22",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-16",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-17",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-18",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-19",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-20",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-21",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-22",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-23",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-24",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-25",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-26",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-27",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-28",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-29",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-23",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-24",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-25",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-26",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-27",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-28",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-29",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-23",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-24",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-25",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-26",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-27",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-28",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-29",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-23",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-24",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-25",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-26",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-27",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-28",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-29",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "open",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-30",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-31",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "8:30〜10:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-30",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-31",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "10:30〜12:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-30",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-31",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "12:30〜14:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-30",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-31",
+   "ground": "北部公園野球場",
+   "court": "内野(12~1月)",
+   "period": "14:30〜16:30",
+   "status": "full",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-04",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-05",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-06",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-07",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
    "source": "toda"
   },
   {
    "date": "2027-01-08",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "open",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
    "source": "toda"
   },
   {
-   "date": "2027-01-09",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
+   "date": "2027-01-04",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
    "period": "10:30〜12:30",
    "status": "closed",
    "source": "toda"
   },
   {
-   "date": "2027-01-13",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
+   "date": "2027-01-05",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
    "period": "10:30〜12:30",
-   "status": "full",
+   "status": "closed",
    "source": "toda"
   },
   {
-   "date": "2027-01-14",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
+   "date": "2027-01-06",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
    "period": "10:30〜12:30",
-   "status": "open",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-07",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "10:30〜12:30",
+   "status": "closed",
    "source": "toda"
   },
   {
    "date": "2027-01-08",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "10:30〜12:30",
+   "status": "closed",
    "source": "toda"
   },
   {
-   "date": "2027-01-09",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
+   "date": "2027-01-04",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
    "period": "12:30〜14:30",
    "status": "closed",
    "source": "toda"
   },
   {
-   "date": "2027-01-13",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
+   "date": "2027-01-05",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
    "period": "12:30〜14:30",
-   "status": "full",
+   "status": "closed",
    "source": "toda"
   },
   {
-   "date": "2027-01-14",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
+   "date": "2027-01-06",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
    "period": "12:30〜14:30",
-   "status": "full",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-07",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "12:30〜14:30",
+   "status": "closed",
    "source": "toda"
   },
   {
    "date": "2027-01-08",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-09",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-13",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-15",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-16",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-17",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-18",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-19",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-20",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-21",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-15",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-16",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-17",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-18",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-19",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-20",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-21",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-15",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-16",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-17",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-18",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-19",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-20",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-21",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-15",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-16",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-17",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-18",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-19",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-20",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-21",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-22",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-23",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-24",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-25",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-26",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-27",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-28",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-22",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-23",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-24",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-25",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-26",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-27",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-28",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-22",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-23",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-24",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-25",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-26",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-27",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-28",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-22",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-23",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-24",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-25",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-26",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-27",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-28",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-29",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-30",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-31",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "8:30〜10:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-29",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-30",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-31",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "10:30〜12:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-29",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-30",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-31",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "12:30〜14:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-29",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "open",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-30",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-31",
-   "ground": "北部公園野球場",
-   "court": "内野(12~1月)",
-   "period": "14:30〜16:30",
-   "status": "full",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-03",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-04",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-05",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-06",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-07",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-03",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-04",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-05",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-06",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-07",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-03",
    "ground": "笹目公園野球場",
    "court": "野球場",
    "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-04",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-05",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-06",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-07",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-03",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "14:30〜16:30",
    "status": "closed",
    "source": "toda"
   },
@@ -20402,10 +20354,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-03",
+   "date": "2027-01-08",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "17:00〜19:00",
+   "period": "14:30〜16:30",
    "status": "closed",
    "source": "toda"
   },
@@ -20442,10 +20394,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-03",
+   "date": "2027-01-08",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "19:00〜21:00",
+   "period": "17:00〜19:00",
    "status": "closed",
    "source": "toda"
   },
@@ -20485,287 +20437,287 @@
    "date": "2027-01-08",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-09",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-13",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "8:30〜10:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-08",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-09",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-13",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-08",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-09",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-13",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-08",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-09",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-13",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-08",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "17:00〜19:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-09",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "17:00〜19:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-10",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "17:00〜19:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-11",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "17:00〜19:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-12",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "17:00〜19:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-13",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "17:00〜19:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-14",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "17:00〜19:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-08",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
    "period": "19:00〜21:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "8:30〜10:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "10:30〜12:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "12:30〜14:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "14:30〜16:30",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "17:00〜19:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-10",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "17:00〜19:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-11",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "17:00〜19:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-12",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "17:00〜19:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-13",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "17:00〜19:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-14",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "17:00〜19:00",
+   "status": "closed",
+   "source": "toda"
+  },
+  {
+   "date": "2027-01-15",
+   "ground": "笹目公園野球場",
+   "court": "野球場",
+   "period": "17:00〜19:00",
    "status": "closed",
    "source": "toda"
   },
@@ -20821,7 +20773,7 @@
    "date": "2027-01-15",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "8:30〜10:30",
+   "period": "19:00〜21:00",
    "status": "closed",
    "source": "toda"
   },
@@ -20874,10 +20826,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-15",
+   "date": "2027-01-22",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "10:30〜12:30",
+   "period": "8:30〜10:30",
    "status": "closed",
    "source": "toda"
   },
@@ -20930,10 +20882,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-15",
+   "date": "2027-01-22",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "12:30〜14:30",
+   "period": "10:30〜12:30",
    "status": "closed",
    "source": "toda"
   },
@@ -20986,10 +20938,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-15",
+   "date": "2027-01-22",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "14:30〜16:30",
+   "period": "12:30〜14:30",
    "status": "closed",
    "source": "toda"
   },
@@ -21042,10 +20994,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-15",
+   "date": "2027-01-22",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "17:00〜19:00",
+   "period": "14:30〜16:30",
    "status": "closed",
    "source": "toda"
   },
@@ -21098,10 +21050,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-15",
+   "date": "2027-01-22",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "19:00〜21:00",
+   "period": "17:00〜19:00",
    "status": "closed",
    "source": "toda"
   },
@@ -21157,7 +21109,7 @@
    "date": "2027-01-22",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "8:30〜10:30",
+   "period": "19:00〜21:00",
    "status": "closed",
    "source": "toda"
   },
@@ -21210,10 +21162,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-22",
+   "date": "2027-01-29",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "10:30〜12:30",
+   "period": "8:30〜10:30",
    "status": "closed",
    "source": "toda"
   },
@@ -21266,10 +21218,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-22",
+   "date": "2027-01-29",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "12:30〜14:30",
+   "period": "10:30〜12:30",
    "status": "closed",
    "source": "toda"
   },
@@ -21322,10 +21274,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-22",
+   "date": "2027-01-29",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "14:30〜16:30",
+   "period": "12:30〜14:30",
    "status": "closed",
    "source": "toda"
   },
@@ -21378,10 +21330,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-22",
+   "date": "2027-01-29",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "17:00〜19:00",
+   "period": "14:30〜16:30",
    "status": "closed",
    "source": "toda"
   },
@@ -21434,10 +21386,10 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-22",
+   "date": "2027-01-29",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "19:00〜21:00",
+   "period": "17:00〜19:00",
    "status": "closed",
    "source": "toda"
   },
@@ -21493,7 +21445,7 @@
    "date": "2027-01-29",
    "ground": "笹目公園野球場",
    "court": "野球場",
-   "period": "8:30〜10:30",
+   "period": "19:00〜21:00",
    "status": "closed",
    "source": "toda"
   },
@@ -21514,14 +21466,6 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-29",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
    "date": "2027-01-30",
    "ground": "笹目公園野球場",
    "court": "野球場",
@@ -21534,14 +21478,6 @@
    "ground": "笹目公園野球場",
    "court": "野球場",
    "period": "10:30〜12:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-29",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "12:30〜14:30",
    "status": "closed",
    "source": "toda"
   },
@@ -21562,14 +21498,6 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-29",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "14:30〜16:30",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
    "date": "2027-01-30",
    "ground": "笹目公園野球場",
    "court": "野球場",
@@ -21586,14 +21514,6 @@
    "source": "toda"
   },
   {
-   "date": "2027-01-29",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "17:00〜19:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
    "date": "2027-01-30",
    "ground": "笹目公園野球場",
    "court": "野球場",
@@ -21606,14 +21526,6 @@
    "ground": "笹目公園野球場",
    "court": "野球場",
    "period": "17:00〜19:00",
-   "status": "closed",
-   "source": "toda"
-  },
-  {
-   "date": "2027-01-29",
-   "ground": "笹目公園野球場",
-   "court": "野球場",
-   "period": "19:00〜21:00",
    "status": "closed",
    "source": "toda"
   },
