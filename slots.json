@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:17:19.304598+09:00",
+ "updated": "2027-01-02T16:37:19.247890+09:00",
  "holidays": [
   "2027-01-11",
   "2027-02-11",
@@ -27,18 +27,18 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2027-01-02T16:17:19.304598+09:00",
+   "at": "2027-01-02T16:37:19.247890+09:00",
    "error": null,
    "day": "2027-01-02",
-   "checks": 50,
+   "checks": 51,
    "fails": 0
   },
   "toda": {
    "ok": true,
-   "at": "2027-01-02T16:17:19.304598+09:00",
+   "at": "2027-01-02T16:37:19.247890+09:00",
    "error": null,
    "day": "2027-01-02",
-   "checks": 22,
+   "checks": 23,
    "fails": 0
   }
  },
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-28T16:37:21.815981+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1527,
-   "open": 397,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-12-28T16:37:21.815981+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 466,
-   "open": 25,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-28T16:57:24.433523+09:00",
    "src": "kawaguchi",
@@ -5502,6 +5484,24 @@
    "open": 25,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2027-01-02T16:37:19.247890+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1611,
+   "open": 821,
+   "new": 0,
+   "error": ""
+  },
+  {
+   "at": "2027-01-02T16:37:19.247890+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 396,
+   "open": 25,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -5821,8 +5821,48 @@
    "date": "2027-01-05",
    "ground": "新郷スポーツセンター",
    "court": "競技場（運動場）",
-   "period": "終日",
+   "period": "9:00〜11:00",
    "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-05",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "11:00〜13:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-05",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "13:00〜15:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-05",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "15:00〜17:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-05",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "17:00〜19:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-05",
+   "ground": "新郷スポーツセンター",
+   "court": "競技場（運動場）",
+   "period": "19:00〜21:00",
+   "status": "open",
    "source": "kawaguchi"
   },
   {
