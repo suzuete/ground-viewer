@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:17:18.742480+09:00",
+ "updated": "2027-01-02T19:37:19.155717+09:00",
  "holidays": [
   "2027-01-11",
   "2027-02-11",
@@ -27,18 +27,18 @@
  "source_status": {
   "kawaguchi": {
    "ok": true,
-   "at": "2027-01-02T19:17:18.742480+09:00",
+   "at": "2027-01-02T19:37:19.155717+09:00",
    "error": null,
    "day": "2027-01-02",
-   "checks": 59,
+   "checks": 60,
    "fails": 0
   },
   "toda": {
    "ok": true,
-   "at": "2027-01-02T19:17:18.742480+09:00",
+   "at": "2027-01-02T19:37:19.155717+09:00",
    "error": null,
    "day": "2027-01-02",
-   "checks": 31,
+   "checks": 32,
    "fails": 0
   }
  },
@@ -103,24 +103,6 @@
   ]
  },
  "history": [
-  {
-   "at": "2026-12-28T19:37:22.402892+09:00",
-   "src": "kawaguchi",
-   "ok": true,
-   "slots": 1527,
-   "open": 397,
-   "new": 0,
-   "error": ""
-  },
-  {
-   "at": "2026-12-28T19:37:22.402892+09:00",
-   "src": "toda",
-   "ok": true,
-   "slots": 466,
-   "open": 25,
-   "new": 0,
-   "error": ""
-  },
   {
    "at": "2026-12-28T19:57:22.056771+09:00",
    "src": "kawaguchi",
@@ -5502,6 +5484,24 @@
    "open": 25,
    "new": 0,
    "error": ""
+  },
+  {
+   "at": "2027-01-02T19:37:19.155717+09:00",
+   "src": "kawaguchi",
+   "ok": true,
+   "slots": 1621,
+   "open": 823,
+   "new": 2,
+   "error": ""
+  },
+  {
+   "at": "2027-01-02T19:37:19.155717+09:00",
+   "src": "toda",
+   "ok": true,
+   "slots": 396,
+   "open": 25,
+   "new": 0,
+   "error": ""
   }
  ],
  "slots": [
@@ -6741,7 +6741,47 @@
    "date": "2027-01-09",
    "ground": "安行スポーツセンター",
    "court": "野球場",
-   "period": "終日",
+   "period": "9:00〜11:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "11:00〜13:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "13:00〜15:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "15:00〜17:00",
+   "status": "open",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "17:00〜19:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "安行スポーツセンター",
+   "court": "野球場",
+   "period": "19:00〜21:00",
    "status": "full",
    "source": "kawaguchi"
   },
@@ -6749,7 +6789,47 @@
    "date": "2027-01-09",
    "ground": "戸塚スポーツセンター",
    "court": "多目的グラウンド（1面）",
-   "period": "終日",
+   "period": "9:00〜11:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "戸塚スポーツセンター",
+   "court": "多目的グラウンド（1面）",
+   "period": "11:00〜13:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "戸塚スポーツセンター",
+   "court": "多目的グラウンド（1面）",
+   "period": "13:00〜15:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "戸塚スポーツセンター",
+   "court": "多目的グラウンド（1面）",
+   "period": "15:00〜17:00",
+   "status": "full",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "戸塚スポーツセンター",
+   "court": "多目的グラウンド（1面）",
+   "period": "17:00〜19:00",
+   "status": "open",
+   "source": "kawaguchi"
+  },
+  {
+   "date": "2027-01-09",
+   "ground": "戸塚スポーツセンター",
+   "court": "多目的グラウンド（1面）",
+   "period": "19:00〜21:00",
    "status": "full",
    "source": "kawaguchi"
   },
